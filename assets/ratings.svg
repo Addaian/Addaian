@@ -8,10 +8,10 @@
 <text x="512" y="66" class="dim">@scrap2</text>
 <line x1="36" y1="80" x2="586" y2="80" stroke="#30363d"/>
 <text x="36" y="104" class="lbl">bullet</text>
-<text x="230" y="106" class="r">2155</text>
-<text x="288" y="104" class="dim">1,837 games</text>
-<text x="430" y="106" class="r">1964</text>
-<text x="488" y="104" class="dim">9,212 games</text>
+<text x="230" y="106" class="r">2161</text>
+<text x="288" y="104" class="dim">1,852 games</text>
+<text x="430" y="106" class="r">1939</text>
+<text x="488" y="104" class="dim">9,241 games</text>
 <text x="36" y="138" class="lbl">blitz</text>
 <text x="230" y="140" class="r">2078</text>
 <text x="288" y="138" class="dim">2,695 games</text>
