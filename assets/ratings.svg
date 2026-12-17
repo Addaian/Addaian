@@ -10,8 +10,8 @@
 <text x="36" y="104" class="lbl">bullet</text>
 <text x="230" y="106" class="r">2161</text>
 <text x="288" y="104" class="dim">1,852 games</text>
-<text x="430" y="106" class="r">1921</text>
-<text x="488" y="104" class="dim">9,514 games</text>
+<text x="430" y="106" class="r">1938</text>
+<text x="488" y="104" class="dim">9,543 games</text>
 <text x="36" y="138" class="lbl">blitz</text>
 <text x="230" y="140" class="r">2078</text>
 <text x="288" y="138" class="dim">2,695 games</text>
@@ -23,8 +23,8 @@
 <text x="430" y="174" class="r">1996</text>
 <text x="488" y="172" class="dim">116 games</text>
 <text x="36" y="206" class="lbl">puzzles</text>
-<text x="230" y="208" class="r">2096</text>
-<text x="288" y="206" class="dim">4,785 solved</text>
+<text x="230" y="208" class="r">2119</text>
+<text x="288" y="206" class="dim">4,788 solved</text>
 <text x="430" y="208" class="r">2256</text>
 <text x="488" y="206" class="dim">peak</text>
 </svg>
